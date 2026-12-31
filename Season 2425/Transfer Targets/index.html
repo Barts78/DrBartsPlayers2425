@@ -1,0 +1,1663 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.26">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Dr Barts</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="index_files/libs/clipboard/clipboard.min.js"></script>
+<script src="index_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="index_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="index_files/libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="index_files/libs/quarto-html/popper.min.js"></script>
+<script src="index_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="index_files/libs/quarto-html/anchor.min.js"></script>
+<link href="index_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="index_files/libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="index_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="index_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="index_files/libs/bootstrap/bootstrap-839ef53b3282e9037378c6d4369ccccd.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+
+</head>
+
+<body class="quarto-light">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-full">
+
+<main class="content column-page" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Dr Barts</h1>
+<p class="subtitle lead">Transfer Target Analysis</p>
+</div>
+
+
+
+<div class="quarto-title-meta column-page">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="hero">
+<section id="dr-barts" class="level1 hero-text">
+<h1>Dr Barts</h1>
+<p class="hero-kicker">
+</p><p>Football Stats Hub</p>
+<p></p>
+<p class="hero-blurb">
+</p><p>I am a part time football analyst specialising in the Quarto and R ecosystems.</p>
+<p></p>
+<div class="hero-links">
+<p><a class="hero-link" href="https://github.com/Barts78"><i class="bi bi-github"></i></a> <a class="hero-link" href="https://twitter.com/Barts78"><i class="bi bi-twitter"></i></a> <a class="hero-link" href="https://www.linkedin.com/in/phil-barter-55500122/"><i class="bi bi-linkedin"></i></a> <a class="hero-link" href="https://bsky.app/profile/barts78.bsky.social"><i class="bi bi-bluesky"></i></a></p>
+</div>
+</section>
+<div class="hero-portrait">
+<p><img src="Images/Social_profile.png" class="hero-avatar img-fluid"></p>
+</div>
+</div>
+<div class="bio-card">
+<div class="bio-title">
+<p><b>Bio</b></p>
+</div>
+<p>This is a home for my football visualisation work across <strong>AI UP</strong> and <strong>TMM</strong> pods for <strong>Season</strong> <strong>2025 - 2026</strong></p>
+<p class="bio-affiliation" style="margin-top:0.75rem; font-size:0.85em; color:#666;">
+Dr Phil Barter – Associate Professor, Middlesex University (Mauritius &amp; London). ORCID: <a href="https://orcid.org/0009-0005-4041-4288" target="_blank">https://orcid.org/0009-0005-4041-4288</a>. Views and analysis are my own and do not represent the university.
+</p>
+</div>
+<section id="transfer-target-analysis" class="level2">
+<h2 class="anchored" data-anchor-id="transfer-target-analysis">Transfer Target Analysis</h2>
+<div class="grid">
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Air Nouri thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Air%20Nouri/Air%20Nouri%20Dashboard.html">Air Nouri</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Air Nouri update thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Air%20Nouri%20update/Air%20Nouri%20Dashboard.html">Air Nouri update</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Akilouche thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Akilouche/Akilouche%20Dashboard.html">Akilouche</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Alvarez thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Alvarez/Alvarez%20Dashboard.html">Alvarez</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Amoura thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Amoura/Amoura%20Dashboard.html">Amoura</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Araujo thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Araujo/Araujo%20Dashboard.html">Araujo</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Bajcetic thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Bajcetic/Bajcetic%20Dashboard.html">Bajcetic</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Bakayoko thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Bakayoko/Bakayoko%20Dashboard.html">Bakayoko</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Baleba thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Baleba/Baleba%20Dashboard.html">Baleba</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Barcola thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Barcola/">Barcola</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Camara thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Camara/Camara%20Dashboard.html">Camara</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Carreras thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Carreras/Carreras%20Dashboard.html">Carreras</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Cherki thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Cherki/Cherki%20Dashboard.html">Cherki</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Colwill thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Colwill/Colwill%20Dashboard.html">Colwill</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Cunha thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Cunha/Cunha%20Dashboard.html">Cunha</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="De winter thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="De%20winter/De%20winter%20Dashboard.html">De winter</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Delap thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Delap/Delap%20Dashboard.html">Delap</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Diaz thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Diaz/Diaz%20Dashboard.html">Diaz</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Dibling thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Dibling/Dibling%20Dashboard.html">Dibling</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Diomande thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Diomande/Diomande%20Dashboard.html">Diomande</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Diouf thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Diouf/Diouf%20dashboard.html">Diouf</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Doak thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Doak/Doak%20Dashboard.html">Doak</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Ederson thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Ederson/Ederson%20Dashboard.html">Ederson</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Ekiteke thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Ekiteke/Ekiteke%20Dashboard.html">Ekiteke</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Ekitike update thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Ekitike%20update/Ekitike%20update%20Dashboard.html">Ekitike update</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Emery thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Emery/Zaire-Emery%20Dashboard.html">Emery</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Fernandes thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Fernandes/Fernandes%20Dashboard.html">Fernandes</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Fofana thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Fofana/Fofana%20Dashboard.html">Fofana</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Fofana Update thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Fofana%20Update/Fofana%20update%20Dashboard.html">Fofana Update</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Frimpong thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Frimpong/Frimpong%20Dashboard.html">Frimpong</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Gittens thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Gittens/Gittens%20Dashboard.html">Gittens</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Gordon thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Gordon/Gordon%20Dashboard.html">Gordon</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Gordon Update thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Gordon%20Update/Gordon%20update%20Dashboard.html">Gordon Update</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Guehi thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Guehi/Guehi%20Dashboard.html">Guehi</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Guehi update thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Guehi%20update/Guehi%20update%20Dashboard.html">Guehi update</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Gutierrez thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Gutierrez/Gutierriz%20Dashboard.html">Gutierrez</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Gyokeres thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Gyokeres/Gyokeres%20Dashboard.html">Gyokeres</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Hato thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Hato/Hato%20Dashboard.html">Hato</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Hato update thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Hato%20update/Hato%20update%20Dashboard.html">Hato update</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Hincapie thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Hincapie/Hincapie%20Dashboard.html">Hincapie</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Huijsen thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Huijsen/Huijsen%20Dashboard.html">Huijsen</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Isak thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Isak/Isak%20Dashboard.html">Isak</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Isak update thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Isak%20update/Isak%20update%20Dashboard.html">Isak update</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Jacquet thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Jacquet/docs/Jacquet%20Dashboard.html">Jacquet</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Kamara thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Kamara/Kamara%20Dashboard.html">Kamara</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Kerkez thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Kerkez/Air%20Nouri%20Dashboard.html">Kerkez</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Khvicha thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Khvicha/Khvicha%20dashboard.html">Khvicha</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Kone thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Kone/Kone%20Dashboard.html">Kone</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Koulierakos thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Koulierakos/Koulierakos%20Dashboard.html">Koulierakos</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Kubo thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Kubo/Kubo%20Dashboard.html">Kubo</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Kudus thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Kudus/Transfers%20Dashboard.html">Kudus</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Larson thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Larson/Larson%20Dashboard.html">Larson</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Leoni thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Leoni/Leoni%20Dashboard.html">Leoni</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Lopez thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Lopez/Lopez%20Dashboard.html">Lopez</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Lukeba thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Lukeba/Lukeba%20Dashboard.html">Lukeba</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Lukeba update thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Lukeba%20update/Lukeba%20update%20Dashboard.html">Lukeba update</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Marmoush thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Marmoush/Marmoush%20Dashboard.html">Marmoush</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Mbeumo thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Mbeumo/Mbeumo%20Dashboard.html">Mbeumo</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Mbeumo Update thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Mbeumo%20Update/Mbeumo%20Update%20Dashboard.html">Mbeumo Update</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Nusa thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Nusa/Nusa%20Dashboard.html">Nusa</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Olise thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Olise/docs/Olise%20Dashboard.html">Olise</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Osimhen thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Osimhen/Osimhen%20Dashboard.html">Osimhen</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Osimhen Update thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Osimhen%20Update/Osimhen%20update%20Dashboard.html">Osimhen Update</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Pacho thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Pacho/Pacho%20Dashboard.html">Pacho</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Pedro thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Pedro/Pedro%20Dashboard.html">Pedro</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Ramos thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Ramos/Ramos%20Dashboard.html">Ramos</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Ratiju thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Ratiju/Ratiju%20Dashboard.html">Ratiju</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Reed thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Reed/Reed%20Dashboard.html">Reed</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Ricci thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Ricci/Ricci%20Dashboard.html">Ricci</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Rodgers thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Rodgers/Rodgers%20Dashboard.html">Rodgers</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Rodriguez thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Rodriguez/Rodriguez%20Dashboard.html">Rodriguez</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Rodrygo thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Rodrygo/Rodrygo%20Dashboard.html">Rodrygo</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Rodrygo Update thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Rodrygo%20Update/Rodrygo%20update%20Dashboard.html">Rodrygo Update</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Rovalla thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Rovalla/Rovella%20Dashboard.html">Rovalla</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Schlotterbeck thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Schlotterbeck/Schlotterbeck%20Dashboard.html">Schlotterbeck</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Semenyo thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Semenyo/Semenyo%20Dashboard.html">Semenyo</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Sesko thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Sesko/Sesko%20Dashboard.html">Sesko</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Simonds thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Simonds/Simonds%20Dashboard.html">Simonds</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Stiller thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Stiller/Stiller%20Dashboard.html">Stiller</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="TIzmas thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="TIzmas/Tizmas%20Dashboard.html">TIzmas</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Tchoumeni thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Tchoumeni/Tchoumeni%20Dashboard.html">Tchoumeni</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Timber thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Timber/Timber%20Dashboard.html">Timber</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Van de Berg thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Van%20de%20Berg/Sepp%20Dashboard.html">Van de Berg</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Van hecke thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Van%20hecke/Van%20Hecke%20Dashboard.html">Van hecke</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Vanderson thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Vanderson/Vanderson%20Dashboard.html">Vanderson</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Varela thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Varela/Varela%20Dashboard.html">Varela</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Wharton thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Wharton/Wharton%20Dashboard.html">Wharton</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Wharton Update thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Wharton%20Update/Wharton%20Update%20Dashboard.html">Wharton Update</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Williams thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Williams/Williams%20Dashboard.html">Williams</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Wirtz thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Wirtz/Wirtz%20Dashboard.html">Wirtz</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Yoro thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Yoro/Yoro%20Dashboard.html">Yoro</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Zubimendi thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Zubimendi/Zubimendi%20Dashboard.html">Zubimendi</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="Zubimendi update thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="Zubimendi%20update/Zubimendi%20Dashboard.html">Zubimendi update</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="dummin thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="dummin/">dummin</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="khanoussas thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="khanoussas/Khanoussas%20Dashboard.html">khanoussas</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+<div class="g-col-12 g-col-md-6 g-col-lg-4">
+  <div class="card season-card">
+    <div class="season-card-media">
+      <img src="Images/Premier-League-ball.png" class="card-img-top img-fluid" alt="rogers thumbnail">
+    </div>
+    <div class="card-body">
+      <h3 class="anchored"><a href="rogers/docs/Rogers%20Dashboard.html">rogers</a></h3>
+      <div class="text-muted">Browse dashboards &amp; visuals</div>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<!-- ## [Specials](Specials/)
+## [FA Cup](FA%20Cup/)
+## [EPL](EPL/) -->
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
